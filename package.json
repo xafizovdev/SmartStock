@@ -1,0 +1,12 @@
+{
+  "name": "smartstock-planning",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Offline demand forecasting and replenishment planning for small retailers.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/forecast.test.js",
+    "backtest": "node tools/audit.js"
+  }
+}
