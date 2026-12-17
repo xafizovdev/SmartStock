@@ -1,5 +1,7 @@
 # SmartStock
 
+**[Open SmartStock in your browser](https://xafizovdev.github.io/SmartStock/)**
+
 An offline inventory planner for small shops.
 
 A buyer has 56 clocks in stock. The supplier takes four days to deliver. Will the clocks last until then? The demo predicts a shortage on 11 December, before the shipment arrives. Increasing the order alone would leave that gap. The buyer also needs an earlier shipment.
@@ -31,7 +33,7 @@ Lower error is better. The weekly baseline won one of the six periods. Large who
 
 ## Development
 
-The release includes the built HTML, source modules and local dependencies. Edit the sources in web/ and rebuild. The Python launcher uses only the standard library.
+The release includes the built HTML, source modules and local dependencies. Edit the sources in web/ and rebuild. GitHub Pages serves the published copy of SmartStock.html as index.html from the gh-pages branch. Changes to main need a separate publication step. The Python launcher uses only the standard library.
 
 ```sh
 python run.py --build --no-open
